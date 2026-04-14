@@ -4,4 +4,5 @@ Study SQL
 Study React
 Study Java
 Study C
-Lose weight
+Study PySpark
+Study JavaScript
